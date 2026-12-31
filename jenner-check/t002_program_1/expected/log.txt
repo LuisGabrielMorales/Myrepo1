@@ -1,0 +1,10 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          %PUT THIS IS A TEST;
+THIS IS A TEST
+5
+6          %PUT THIS IS ANOTHER TEST;
+THIS IS ANOTHER TEST
+7
