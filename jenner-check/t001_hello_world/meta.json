@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hello_world",
+  "source_file": "Hello World.sas",
+  "source_blob_sha": "f8a18c6f5e0845c07faa4de45043733bd3e76d3f",
+  "source_commit": "903285a8bfa706b2bf9b581b9eb851068e1972c6",
+  "notes": "%PUT-only script, copied byte-identical; no data needed; autoexec caps obs at 100"
+}

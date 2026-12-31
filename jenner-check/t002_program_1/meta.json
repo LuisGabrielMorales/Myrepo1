@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_program_1",
+  "source_file": "Program 1.sas",
+  "source_blob_sha": "6930d8dd9b5841707f50ab0ab85a52dd0b9a7730",
+  "source_commit": "903285a8bfa706b2bf9b581b9eb851068e1972c6",
+  "notes": "%PUT-only script, copied byte-identical; no data needed; autoexec caps obs at 100"
+}
